@@ -26,7 +26,7 @@
 
 Atuo em tecnologia desde **2003**, com uma trajetória que evoluiu do design e desenvolvimento web para a **Engenharia de Software**, aplicações web, produtos digitais, e-commerce e desenvolvimento Full Stack.
 
-Sou formado em **Sistemas para Internet** e **Segurança da Informação** — uma combinação que ampliou minha forma de pensar software, considerando não apenas a implementação, mas também arquitetura, experiência, performance, qualidade e segurança.
+Sou formado em **Sistemas para Internet** e **Segurança da Informação**, uma combinação que ampliou minha forma de pensar software, considerando não apenas a implementação, mas também arquitetura, experiência, performance, qualidade e segurança.
 
 Atualmente, atuo como **Software Engineer e cofundador da Beez Creative**, desenvolvendo soluções digitais, aplicações web, sistemas sob medida e projetos de e-commerce.
 
