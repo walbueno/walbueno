@@ -209,7 +209,7 @@ Atuação por mais de uma década no desenvolvimento e evolução de projetos we
 
 #### **Atuação Freelancer**
 
-**Desenvolvedor Web · 2006–2009**
+**Desenvolvedor Web · 2003–2006**
 
 Início da trajetória profissional com desenvolvimento de sites e interfaces web, reunindo conhecimentos de design, comunicação visual e tecnologias para a web.
 
