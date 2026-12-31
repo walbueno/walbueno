@@ -260,6 +260,7 @@ Meu foco profissional está na **Engenharia de Software aplicada a aplicações 
 * Engenharia de Software
 * Aplicações Web
 * Front-End & Full Stack
+* Arquitetura de Software
 * Produtos Digitais
 * E-commerce
 * Performance
