@@ -1,84 +1,85 @@
-<h1 align="center">Hi there, I'm William Bueno 👋</h1>
+<h1>Olá, eu sou William Bueno.</h1>
 
-<p align="center">
-  <strong>Software Engineer · Web Applications · Digital Products</strong>
+<p>
+  <strong>Software Engineer · Web Applications · Digital Products · Full Stack · Application Security</strong>
 </p>
 
-<p align="center">
-  <em>"Construir software não é apenas fazer funcionar. É criar soluções que façam sentido para o negócio, sejam boas para quem utiliza e sejam confiáveis para quem depende delas."</em>
+<p>
+  Atuo no desenvolvimento de aplicações web e produtos digitais desde 2003, combinando experiência em desenvolvimento de interfaces,
+  engenharia de software, arquitetura de aplicações e segurança.
+
+  Minha trajetória começou no design e desenvolvimento Front-End e evoluiu para uma atuação mais ampla, envolvendo desenvolvimento Full Stack, integração de sistemas, construção de aplicações e evolução de produtos digitais.
+
+Tenho interesse especial em criar soluções que equilibrem qualidade técnica, experiência do usuário, manutenibilidade e segurança.
 </p>
 
-<p align="center">
+<p>
   <a href="https://www.linkedin.com/in/walbueno" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://williambueno.com.br" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white" alt="Portfolio">
   </a>
-  <a href="https://beezcreative.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/Beez_Creative-6C63FF?style=flat&logo=rocket&logoColor=white" alt="Beez Creative">
-  </a>
 </p>
 
 ---
 
-## 🚀 Sobre Mim
+### Sobre Mim
 
-Atuo em tecnologia desde **2003**, com uma trajetória que evoluiu do design e desenvolvimento web para a **Engenharia de Software**, aplicações web, produtos digitais, e-commerce e desenvolvimento Full Stack.
+Sou Software Engineer e cofundador da Beez Creative, onde participo do desenvolvimento de soluções digitais, aplicações web e projetos sob medida.
 
-Sou formado em **Sistemas para Internet** e **Segurança da Informação**, uma combinação que ampliou minha forma de pensar software, considerando não apenas a implementação, mas também arquitetura, experiência, performance, qualidade e segurança.
+Ao longo de mais de duas décadas, trabalhei com diferentes tecnologias, plataformas e modelos de negócio, contribuindo para projetos corporativos, sistemas web, e-commerce e produtos digitais.
 
-Atualmente, atuo como **Software Engineer e cofundador da Beez Creative**, desenvolvendo soluções digitais, aplicações web, sistemas sob medida e projetos de e-commerce.
+Minha formação em Segurança da Informação e Sistemas para Internet complementa a experiência prática e amplia minha visão sobre o desenvolvimento de software, desde a concepção das interfaces até a arquitetura, integração e proteção das aplicações.
 
-Através da Beez, também atuo no ecossistema de comércio eletrônico por meio de **parcerias oficiais com Tray e Bagy**.
+**Principais áreas de atuação:**
 
+* Engenharia e desenvolvimento de software.
+* Desenvolvimento Front-End e Full Stack.
+* Aplicações web e produtos digitais.
+* Arquitetura e integração de aplicações.
+* APIs e serviços web.
+* Segurança de aplicações e desenvolvimento seguro.
+* UX/UI e desenvolvimento de interfaces.
+* E-commerce e plataformas digitais.
 ---
 
-## 🧠 Como Penso Software
+### Como Penso Software
 
 Não vejo desenvolvimento como uma etapa isolada de programação.
 
 Uma aplicação precisa considerar diferentes dimensões integradas:
 
-* 🎯 **Produto** — Qual problema estamos resolvendo?
-* 👥 **Experiência** — Como as pessoas irão utilizar a solução?
-* ⚙️ **Engenharia** — Como o software será estruturado e evoluído?
-* ⚡ **Performance** — Como garantir eficiência e boa experiência?
-* 🛡️ **Segurança** — Quais riscos precisam ser considerados desde o desenvolvimento?
-* 📈 **Negócio** — Como a tecnologia contribui para o resultado?
+* **Produto:** Qual problema estamos resolvendo?
+* **Experiência:** Como as pessoas irão utilizar a solução?
+* **Engenharia:** Como o software será estruturado e evoluído?
+* **Performance:** Como garantir eficiência e boa experiência?
+* **Segurança:** Quais riscos precisam ser considerados desde o desenvolvimento?
+* **Negócio:** Como a tecnologia contribui para o resultado?
 
 Para mim, software bem construído precisa ser mais do que funcional. Precisa ser **compreensível, evolutivo, utilizável e confiável**.
 
 ---
 
-## 🛠️ O que Faço
+### Tecnologias & Ferramentas
 
-* **Software Engineering** & **Web Applications**
-* **Front-End & Full Stack Development**
-* Digital Products & **E-commerce**
-* APIs & System Integration
-* Performance & Accessibility (WCAG)
-* UX/UI
-* **Secure Software Development**
-* Refactoring, Code Quality & Technical Evolution
-
----
-
-## 🧰 Tecnologias & Ferramentas
+Minha experiência envolve diferentes tecnologias e ecossistemas, aplicados de acordo com as necessidades de cada projeto.
 
 | Categoria         | Tecnologias                                                                                               |
 | :---------------- | :-------------------------------------------------------------------------------------------------------- |
-| **Front-End**     | `JavaScript` · `TypeScript` · `React` · `Next.js` · `Angular` · `HTML5` · `CSS3`                          |
-| **Back-End**      | `Node.js` · `PHP` · `C#` · `.NET` · `REST APIs`                                                           |
-| **Web & Product** | `UX/UI` · `Figma` · `Accessibility` · `WCAG` · `Web Performance` · `SEO` · `E-commerce`                   |
-| **Engineering**   | `Clean Code` · `Code Review` · `Refactoring` · `Git` · `GitHub` · `GitLab` · `Docker` · `CI/CD`           |
-| **Security**      | `Information Security` · `Web Application Security` · `Secure Development` · `OWASP` · `Security Headers` |
+| **Front-End**     | JavaScript · TypeScript · React · Next.js · Angular · HTML5 · CSS3 · Styled Components                    |
+| **Back-End**      | Node.js · PHP · C# · .NET · ASP.NET MVC · ASP.NET Web API · REST APIs                                     |
+| **Web & Product** | UX/UI · Figma · Accessibility · Web Performance · SEO · E-commerce · WordPress                            |
+| **Engineering**   | Clean Code · Code Review · Refactoring · Git · GitHub · GitLab · Docker · CI/CD                           |
+| **Security**      | Information Security · Web Application Security · Secure Development · OWASP · Security Headers           |
 
 ---
 
-## 📂 Projetos em Destaque
+### Projetos em Destaque
 
-### [UPM Frontend — Next.js](https://github.com/walbueno/UPM-Frontend-NEXTJS)
+Reúno aqui projetos que demonstram diferentes aspectos da minha experiência e interesses técnicos, incluindo aplicações, experimentos e implementações demonstrativas.
+
+#### [UPM Frontend — Next.js](https://github.com/walbueno/UPM-Frontend-NEXTJS)
 
 Aplicação web desenvolvida com **Next.js, TypeScript e Tailwind CSS**, explorando arquitetura de aplicação, componentização, organização de código, camada de serviços, métricas e automação de qualidade.
 
@@ -86,7 +87,7 @@ O projeto demonstra decisões relacionadas à construção e evolução de aplic
 
 ---
 
-### [Security Headers Auditor](https://github.com/walbueno/security-headers-auditor)
+#### [Security Headers Auditor](https://github.com/walbueno/security-headers-auditor)
 
 CLI desenvolvida com **Node.js e TypeScript** para análise de HTTP Security Headers.
 
@@ -96,7 +97,7 @@ O projeto verifica headers como **Strict-Transport-Security, Content-Security-Po
 
 ---
 
-### [Storefront Demo](https://github.com/walbueno/storefront-demo)
+#### [Storefront Demo](https://github.com/walbueno/storefront-demo)
 
 Storefront desenvolvido com **Next.js, React e TypeScript**, explorando uma jornada de compra completa:
 
@@ -108,7 +109,7 @@ O objetivo é demonstrar fundamentos de **produto digital e e-commerce** no dese
 
 ---
 
-### [Secure Checkout Flow](https://github.com/walbueno/secure-checkout-flow)
+#### [Secure Checkout Flow](https://github.com/walbueno/secure-checkout-flow)
 
 Fluxo de checkout demonstrativo desenvolvido com **Next.js, React, TypeScript e Zod**.
 
@@ -120,7 +121,7 @@ O objetivo é estudar como aspectos de **segurança podem ser considerados duran
 
 ---
 
-### [API REST Performance Demo](https://github.com/walbueno/API-REST-Performance-Demo)
+#### [API REST Performance Demo](https://github.com/walbueno/API-REST-Performance-Demo)
 
 API REST desenvolvida com **Node.js, TypeScript e Express**, explorando versionamento de API, acesso a dados e medição de tempo de execução.
 
@@ -130,7 +131,7 @@ O objetivo não é apresentar um benchmark de produção, mas demonstrar como di
 
 ---
 
-### [WordPress Headless + Next.js](https://github.com/walbueno/wp-headless-nextjs)
+#### [WordPress Headless + Next.js](https://github.com/walbueno/wp-headless-nextjs)
 
 Aplicação desenvolvida com **Next.js e TypeScript** utilizando o WordPress como CMS desacoplado através da REST API.
 
@@ -142,50 +143,117 @@ O projeto também explora transformação e normalização dos dados, revalidaç
 
 ---
 
-## 💼 Experiência Profissional
+#### [Secure Catalog API](https://github.com/walbueno/secure-catalog-api) (Em desenvolvimento)
 
-### **Beez Creative**
+API REST em desenvolvimento com **Node.js, TypeScript e Express**, concebida para gerenciamento de catálogo e aplicação de práticas de desenvolvimento seguro.
 
-**Cofundador · Software Engineer | 2021–Atual**
+A proposta envolve organização da arquitetura, validação de dados, autenticação, controle de acesso, proteção de endpoints e estruturação de regras de negócio.
 
-Atuação no desenvolvimento de aplicações web, produtos digitais, sistemas sob medida e soluções de e-commerce.
-
-Experiência envolvendo desenvolvimento Front-End e Full Stack, integração de APIs, arquitetura de aplicações, UX/UI, performance, acessibilidade, refatoração e evolução de sistemas.
-
-Através da Beez, também atuo no ecossistema de comércio eletrônico por meio de **parcerias oficiais com Tray e Bagy**.
-
-Entre os projetos desenvolvidos através da Beez estão trabalhos realizados para empresas como **MTCorp Soluções Tecnológicas** e **HTS Global Tech**, envolvendo aplicações corporativas, React, Angular, APIs REST e C#/.NET.
+O projeto busca explorar a construção de APIs seguras, organizadas e preparadas para evolução e integração com aplicações Front-End.
 
 ---
 
-### **IComm Agência Digital**
+### Experiência Profissional
 
-**Front-End Developer | 2009–2020**
+#### **Beez Creative**
 
-Mais de uma década de atuação em desenvolvimento web, WordPress, Front-End e e-commerce.
+**Cofundador · Software Engineer · 2021–Atual**
 
-A trajetória evoluiu de desenvolvimento de temas e plugins para projetos envolvendo interfaces complexas, componentes personalizados, performance, SEO, responsividade, manutenção, segurança e integração com plataformas de comércio eletrônico.
+Atuação no desenvolvimento de soluções digitais, aplicações web, sistemas sob medida e plataformas de e-commerce, participando desde a concepção e estruturação técnica até a implementação, manutenção e evolução dos produtos.
 
-Experiência histórica com ecossistemas como **Tray e VTEX**, incluindo desenvolvimento e customização de interfaces e componentes para e-commerce.
+* Desenvolvimento Front-End e Full Stack com React, Next.js, TypeScript e JavaScript.
+* Construção e integração de APIs REST e serviços de aplicação.
+* Definição de arquitetura, componentização e organização de código.
+* Desenvolvimento de interfaces com foco em UX/UI, responsividade, acessibilidade e performance.
+* Refatoração, manutenção e evolução de aplicações existentes.
+* Desenvolvimento e integração de soluções para e-commerce, incluindo plataformas Tray e Bagy.
+* Atuação em projetos próprios e projetos desenvolvidos para clientes de diferentes segmentos.
+
+**Projetos e experiências por meio da Beez Creative:**
+
+* **HTS Global Tech · Software Engineer / Desenvolvedor C# .NET (2022–2023):** 
+Atuação no desenvolvimento e evolução de uma plataforma corporativa de Compliance, Governança, LGPD e ESG, utilizando C#, ASP.NET MVC, ASP.NET Web API, Entity Framework e React. Participação na arquitetura em camadas, integração de serviços e sustentação de aplicações.
+
+* **MTCorp Soluções Tecnológicas · Desenvolvedor Front-End Pleno (2021–2022):** 
+Desenvolvimento de interfaces e aplicações corporativas utilizando React e Angular, criação de componentes reutilizáveis, integração com APIs REST e implementação de interfaces orientadas por Design System e protótipos no Figma.
 
 ---
 
-### **Dream Of Labs**
+#### **IComm Agência Digital**
 
-**Web Developer | 2006–2009**
+**Analista de Sistemas Web / Desenvolvedor Front-End · 2009–2021**
 
-Atuação em projetos web e WordPress para diferentes empresas e segmentos, incluindo desenvolvimento de sites, personalização de temas e componentes e evolução de projetos digitais.
+Atuação por mais de uma década no desenvolvimento e evolução de projetos web, com experiência em interfaces, sistemas de gerenciamento de conteúdo, e-commerce e integração de serviços.
+
+* Desenvolvimento e customização de sites, temas e plugins WordPress.
+* Desenvolvimento de interfaces com HTML, CSS, JavaScript, PHP e MySQL.
+* Implementação e manutenção de lojas virtuais e soluções de e-commerce.
+* Integração com APIs REST e serviços de terceiros.
+* Análise de requisitos, estruturação de soluções e manutenção de sistemas.
+* Otimização de performance, SEO técnico, responsividade e compatibilidade entre navegadores.
+* Evolução de projetos digitais, desde a implementação de interfaces até a integração de funcionalidades e serviços.
 
 ---
 
-## 🎓 Formação Acadêmica
+#### **Dream Of Labs**
 
-* **Tecnologia em Segurança da Informação** | UNINOVE · 2020–2023
-* **Tecnologia em Sistemas para Internet** | UNINOVE · 2018–2020
+**Web Developer · 2006–2009**
+
+* Desenvolvimento de projetos web e soluções digitais para empresas de diferentes segmentos.
+* Criação e manutenção de sites institucionais.
+* Desenvolvimento e customização de interfaces web.
+* Implementação de funcionalidades e componentes para projetos digitais.
+* Utilização de tecnologias web e sistemas de gerenciamento de conteúdo.
 
 ---
 
-## 🎯 Foco Atual
+#### **Atuação Freelancer**
+
+**Desenvolvedor Web · 2006–2009**
+
+Início da trajetória profissional com desenvolvimento de sites e interfaces web, reunindo conhecimentos de design, comunicação visual e tecnologias para a web.
+
+* Criação de layouts e interfaces para sites.
+* Desenvolvimento com HTML, CSS e JavaScript.
+* Aplicação de fundamentos de design, usabilidade e organização visual.
+* Evolução gradual do trabalho com design para o desenvolvimento de aplicações web.
+---
+
+### Formação Acadêmica
+
+**Tecnologia em Segurança da Informação** <br>
+UNINOVE · 2020–2023
+
+**Tecnologia em Sistemas para Internet** <br>
+UNINOVE · 2018–2020
+
+Minha formação acadêmica contempla Engenharia de Software, Arquitetura de Sistemas, Desenvolvimento Web, Integração de Sistemas, Segurança da Informação, Redes, Governança de TI, Gestão de Riscos e Experiência do Usuário.
+
+---
+
+### Formação Complementar
+
+**Web Designer** <br>
+Escola SENAI Armando Arruda Pereira · 2001-2002
+
+**Designer Gráfico** <br>
+Escola SENAI Armando Arruda Pereira · 2000-2001
+
+---
+
+### Aperfeiçoamento e aprendizado contínuo
+
+Ao longo da minha trajetória, busquei aprofundamento em diferentes tecnologias e disciplinas por meio de cursos e formações complementares.
+
+* **Desenvolvimento:** React, TypeScript, Angular, JavaScript, C#, PHP e WordPress.
+* **Arquitetura e qualidade:** modelagem de dados, testes automatizados, boas práticas de desenvolvimento e integração de aplicações.
+* **UX/UI:** Figma, UX Design, Design Thinking, interfaces e experiência do usuário.
+* **Segurança:** segurança para WordPress, fundamentos de segurança da informação e desenvolvimento seguro.
+* **Ferramentas:** Git, GitHub, Chrome DevTools, Sass e ferramentas do ecossistema Front-End.
+
+---
+
+### Foco Atual
 
 Meu foco profissional está na **Engenharia de Software aplicada a aplicações web e produtos digitais**, integrando:
 
@@ -195,9 +263,10 @@ Meu foco profissional está na **Engenharia de Software aplicada a aplicações 
 * Produtos Digitais
 * E-commerce
 * Performance
-* UX/UI
-* Acessibilidade
+* UX/UI e Acessibilidade
 * Segurança integrada ao desenvolvimento
+
+Continuo aprofundando meus conhecimentos na construção de aplicações web escaláveis, sustentáveis, seguras e orientadas à qualidade.
 
 A tecnologia é o meio.
 
@@ -205,7 +274,15 @@ O objetivo é construir software que possa ser **entendido, evoluído, utilizado
 
 ---
 
-<p align="center">
+### Vamos Conectar?
+
+Estou aberto a conexões profissionais, oportunidades, projetos de desenvolvimento e trocas de conhecimento.
+
+* **LinkedIn:** [walbueno](https://www.linkedin.com/in/walbueno)<br>
+* **Portfólio**: [williambueno.com.br](https://williambueno.com.br)
+
+---
+<p>
   <em>Tecnologia + Produto + Experiência + Performance + Segurança</em>
   <br/>
   <strong>Construir software que faça sentido para o negócio, seja bom para quem utiliza e seja confiável para quem depende dele.</strong>
